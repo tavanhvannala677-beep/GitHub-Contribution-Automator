@@ -10,7 +10,7 @@ When invoked, display this menu:
 1. Create exactly 10 individual commits
 2. Create exactly 15 individual commits
 
-Wait for the user's selection. Do not infer a selection.
+Wait for th[text](<../../Downloads/My-Downloads/GitHub-Commit-Manager-SKILL (1).md>)e user's selection. Do not infer a selection.
 
 ## Option 1
 Create exactly 10 separate commits. The first commit adds this Skill file. The remaining nine commits add one file each: `commit.md` through `commit9.md`.
